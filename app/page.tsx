@@ -289,7 +289,7 @@ export default function Home() {
           </div>
 
           
-<p className="mx-auto mt-16 flex w-full max-w-[280px] flex-col items-center gap-10 text-center text-[10px] font-medium leading-8 tracking-[1px] text-white/70 sm:mt-20 sm:max-w-none sm:flex-row sm:justify-center sm:gap-3 sm:text-xs sm:leading-normal sm:tracking-[3px]">
+<p className="mx-auto mt-16 flex w-full max-w-[280px] flex-col items-center gap-02 text-center text-[10px] font-medium leading-8 tracking-[1px] text-white/70 sm:mt-16 sm:max-w-none sm:flex-row sm:justify-center sm:gap-3 sm:text-xs sm:leading-normal sm:tracking-[3px]">
   <span>AGRO-TOURISM</span>
   <span className="hidden sm:inline">·</span>
   <span>NATURE</span>
