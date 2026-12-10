@@ -128,17 +128,22 @@ const gallery = [
   },
 ];
 
+
 const navLinks = [
-  ["Home", "#home"],
-  ["Our Story", "#story"],
-  ["Experiences", "#experiences"],
-  ["Gallery", "#gallery"],
-  ["Location", "#location"],
-  ["Contact", "#contact"],
+  ["Home", "#home", "මුල් පිටුව"],
+  ["Our Story", "#story", "අපේ කතාව"],
+  ["Experiences", "#experiences", "අත්දැකීම්"],
+  ["Gallery", "#gallery", "ඡායාරූප"],
+  ["Location", "#location", "ස්ථානය"],
+  ["Contact", "#contact", "සම්බන්ධ වන්න"],
 ];
+
+
 
 export default function Home() {
   const [menu, setMenu] = useState(false);
+  const [language, setLanguage] = useState<"en" | "si">("en");
+
 
   return (
     <main className="min-h-screen scroll-smooth bg-[#faf9f3] text-[#193b2b]">
@@ -171,25 +176,42 @@ export default function Home() {
               menu ? "flex" : "hidden"
             } absolute left-0 top-full w-full flex-col gap-6 border-t border-white/10 bg-[#102d21] px-7 py-8 md:static md:flex md:w-auto md:flex-row md:items-center md:gap-7 md:border-0 md:bg-transparent md:p-0`}
           >
-            {navLinks.map(([name, link]) => (
+            
+            {navLinks.map(([name, link, sinhala]) => (
               <a
-                key={name}
+                key={link}
                 href={link}
                 onClick={() => setMenu(false)}
                 className="text-sm tracking-wide text-white/85 transition hover:text-[#d7b875]"
               >
-                {name}
+                {language === "en" ? name : sinhala}
               </a>
             ))}
+
+            <div className="flex items-center justify-center gap-2 border-t border-white/15 pt-5 md:border-l md:border-t-0 md:pl-5 md:pt-0">
+              <button
+                type="button"
+                onClick={() => setLanguage("en")}
+                className={`rounded-full px-3 py-2 text-xs font-bold transition ${
+                  language === "en"
+                    ? "bg-[#d7b875] text-[#193b2b]"
+                    : "text-white/70 hover:text-white"
+                }`}
+              >
+                EN
+              </button>
+
+            </div>
 
             <a
               href="#contact"
               onClick={() => setMenu(false)}
               className="rounded-full bg-[#d7b875] px-6 py-3 text-center text-sm font-bold text-[#193b2b] transition hover:bg-white"
             >
-              Plan Your Visit ↗
+              {language === "en" ? "Plan Your Visit ↗" : "ඔබේ සංචාරය සැලසුම් කරන්න ↗"}
             </a>
           </nav>
+
         </div>
       </header>
 
@@ -219,13 +241,15 @@ export default function Home() {
 
         <div className="relative z-10 mx-auto max-w-5xl px-6 pt-24">
           <p className="mb-8 text-[10px] font-bold uppercase tracking-[6px] text-[#e5ca91] md:text-xs">
-            Discover the Beauty of Sri Lanka
+           {language === "en"
+  ? "Discover the Beauty of Sri Lanka"
+  : "ශ්‍රී ලංකාවේ සුන්දරත්වය අත්විඳින්න"}
           </p>
 
           <div className="mb-5 flex items-center justify-center gap-4">
             <span className="h-px w-12 bg-[#d7b875]/70" />
             <span className="text-[10px] tracking-[5px] text-white/70">
-              NATURE · CULTURE · HERITAGE
+              {language === "en" ? "NATURE · CULTURE · HERITAGE" : "සොබාදහම · සංස්කෘතිය · උරුමය"}
             </span>
             <span className="h-px w-12 bg-[#d7b875]/70" />
           </div>
@@ -238,10 +262,13 @@ export default function Home() {
           </h1>
 
           <p className="mx-auto mt-9 max-w-2xl text-sm leading-8 text-white/85 md:text-lg">
-            Discover Nature. Experience Culture. Feel the Village.
+            {language === "en"
+  ? "Discover Nature. Experience Culture. Feel the Village."
+  : "සොබාදහම සොයා යන්න. සංස්කෘතිය අත්විඳින්න. ගැමි ජීවිතය විඳගන්න."}
             <br />
-            Explore our vision for authentic agro-tourism and rural
-            experiences in Rajanganaya, Sri Lanka.
+            {language === "en"
+  ? "Explore our vision for authentic agro-tourism and rural experiences in Rajanganaya, Sri Lanka."
+  : "ශ්‍රී ලංකාවේ රාජාංගණයේ සැබෑ ගොවි සංචාරක අත්දැකීම් සහ ගැමි ජීවන රටාව පිළිබඳ අපගේ දැක්ම සොයා බලන්න."}
           </p>
 
           <div className="mt-11 flex flex-wrap justify-center gap-4">
@@ -249,20 +276,27 @@ export default function Home() {
               href="#experiences"
               className="rounded-full bg-[#d7b875] px-8 py-4 text-sm font-bold text-[#193b2b] shadow-xl transition duration-300 hover:-translate-y-1 hover:bg-white md:px-10"
             >
-              Explore Planned Experiences ↗
+              {language === "en" ? "Explore Planned Experiences ↗" : "සැලසුම් කළ අත්දැකීම් බලන්න ↗"}
             </a>
 
+            
             <a
               href="#story"
               className="rounded-full border border-white/60 px-8 py-4 text-sm font-medium text-white backdrop-blur-sm transition duration-300 hover:-translate-y-1 hover:bg-white hover:text-[#193b2b] md:px-10"
             >
-              Discover Our Story
+              {language === "en" ? "Discover Our Story" : "අපේ කතාව දැනගන්න"}
             </a>
           </div>
 
-          <p className="mt-20 text-[9px] tracking-[5px] text-white/60 md:text-xs">
-            AGRO-TOURISM · NATURE · SRI LANKAN CULTURE
-          </p>
+          
+<p className="mx-auto mt-16 flex w-full max-w-[280px] flex-col items-center gap-10 text-center text-[10px] font-medium leading-8 tracking-[1px] text-white/70 sm:mt-20 sm:max-w-none sm:flex-row sm:justify-center sm:gap-3 sm:text-xs sm:leading-normal sm:tracking-[3px]">
+  <span>AGRO-TOURISM</span>
+  <span className="hidden sm:inline">·</span>
+  <span>NATURE</span>
+  <span className="hidden sm:inline">·</span>
+  <span>SRI LANKAN CULTURE</span>
+</p>
+
         </div>
 
         <a
@@ -270,10 +304,11 @@ export default function Home() {
           aria-label="Scroll to discover our story"
           className="absolute bottom-8 left-1/2 flex -translate-x-1/2 flex-col items-center gap-3 text-[9px] tracking-[4px] text-white/60 transition hover:text-[#e5ca91]"
         >
-          SCROLL TO DISCOVER
+          {language === "en" ? "Scroll to Discover" : "තවත් විස්තර දැනගැනීමට පහළට යන්න"}
           <span className="h-10 w-px bg-[#d7b875]/70" />
         </a>
       </section>
+
 
       {/* STORY */}
       <section
