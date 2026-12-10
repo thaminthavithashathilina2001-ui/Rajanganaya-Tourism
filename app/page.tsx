@@ -4,7 +4,7 @@
 import { useState } from "react";
 
 const experiences = [
-  { id: "hands-on-farming", n: "01", icon: "🌾", name: "Hands-on Farming", desc: "Discover authentic Sri Lankan agriculture and experience village farming.", img: "photo-1500382017468-9049fed747ef" },
+  { id: "hands-on-farming", n: "01", icon: "🌾", name: "Hands-on Farming", desc: "Discover traditional farming methods and learn about rural agriculture in Rajanganaya." },
   { id: "food-and-culture", n: "02", icon: "🍲", name: "Food & Culture", desc: "Taste traditional village food and discover our cultural heritage.", img: "photo-1547592180-85f173990554" },
   { id: "stays-and-trails", n: "03", icon: "🏡", name: "Stays & Trails", desc: "Relax in nature and explore beautiful countryside trails.", img: "photo-1449158743715-0a90ebb6d2d8" },
   { id: "cable-car", n: "04", icon: "🚡", name: "Cable Car", desc: "Discover breathtaking views and unforgettable adventures.", img: "photo-1473448912268-2022ce9509d8" },
@@ -83,30 +83,31 @@ export default function Home() {
 
         {/* Hero Content */}
         <div className="relative z-10 mx-auto max-w-5xl px-6 pt-20 raj-fade-up">
-          <p className="mb-8 text-xs font-bold uppercase tracking-[6px] text-[#e5ca91]">
-            Welcome to Sri Lanka
-          </p>
+         <p className="mb-8 text-xs font-bold uppercase tracking-[6px] text-[#e5ca91]">
+  Discover the Beauty of Sri Lanka
+</p>
 
           <h1 className="font-serif text-6xl font-semibold leading-tight md:text-8xl">
-            Experience
-            <br />
-            <span className="italic text-[#e5ca91]">
-              Rajanganaya
-            </span>
-          </h1>
+  Rajanganaya
+  <br />
+  <span className="italic text-[#e5ca91]">
+    Tourism
+  </span>
+</h1>
 
           <p className="mx-auto mt-8 max-w-2xl text-base leading-8 text-white/90 md:text-xl">
-            Discover Nature. Experience Culture. Feel the Village.
-            <br />
-            Your unforgettable agro-tourism journey begins here.
-          </p>
+  Discover Nature. Experience Culture. Feel the Village.
+  <br />
+  Explore our vision for authentic agro-tourism and rural experiences
+  in Rajanganaya, Sri Lanka.
+</p>
 
           <div className="mt-10 flex flex-wrap justify-center gap-4">
             <a
               href="#experiences"
               className="rounded-full bg-[#d7b875] px-9 py-4 font-bold text-[#193b2b] transition hover:scale-105"
             >
-              Explore Experiences ↗
+              Explore Planned Experiences ↗
             </a>
 
             <a
@@ -118,8 +119,8 @@ export default function Home() {
           </div>
 
           <p className="mt-20 text-xs tracking-[5px] text-white/75">
-            NATURE · CULTURE · ADVENTURE
-          </p>
+  AGRO-TOURISM · NATURE · SRI LANKAN CULTURE
+</p>
         </div>
       </section>
 
@@ -131,18 +132,22 @@ export default function Home() {
             Discover our destination
           </p>
           <h2 className="mt-5 font-serif text-4xl leading-tight md:text-6xl">
-            Why Should You Visit
-            <span className="block italic text-[#a17d3d]">Rajanganaya?</span>
-          </h2>
-          <p className="mt-8 leading-8 text-gray-600">
-            Because Rajanganaya is more than a destination. It is a place
-            where agriculture, nature, adventure and authentic Sri Lankan
-            village culture come together.
-          </p>
+  Discover
+  <span className="block italic text-[#a17d3d]">
+    Rajanganaya, Sri Lanka
+  </span>
+</h2>
+         <p className="mt-8 leading-8 text-gray-600">
+  Rajanganaya, Sri Lanka, is a beautiful destination with rich
+  agricultural landscapes, natural beauty and traditional village
+  culture. Our vision is to develop meaningful agro-tourism experiences
+  that connect visitors with rural life, nature and local traditions.
+</p>
           <p className="mt-4 leading-8 text-gray-600">
-            Discover rural traditions, connect with nature and create
-            unforgettable memories with our local community.
-          </p>
+  From traditional farming and authentic Sri Lankan food to nature,
+  outdoor adventures and peaceful countryside stays, Rajanganaya
+  offers the inspiration for a unique rural tourism destination.
+</p>
           <a href="#experiences" className="mt-8 inline-block border-b-2 border-[#a17d3d] pb-2 font-bold">
             Discover Our Experiences ↗
           </a>
@@ -150,7 +155,7 @@ export default function Home() {
 
         <div className="overflow-hidden rounded-[30px]">
           <img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?w=1000"
-            alt="Beautiful green countryside"
+            alt="Green countryside landscape representing rural tourism in Rajanganaya, Sri Lanka"
             className="h-[450px] w-full object-cover transition duration-700 hover:scale-105" />
         </div>
       </section>
@@ -171,10 +176,11 @@ export default function Home() {
               </span>
             </h2>
 
-            <p className="mx-auto mt-6 max-w-2xl leading-8 text-white/70">
-              Find us near the beautiful Rajanganaya Lake and begin
-              your unforgettable Sri Lankan countryside experience.
-            </p>
+           <p className="mx-auto mt-6 max-w-2xl leading-8 text-white/70">
+  Explore Rajanganaya Lake in Sri Lanka and discover the natural
+  beauty of the surrounding countryside. We aim to create future
+  agro-tourism experiences inspired by this beautiful destination.
+</p>
           </div>
 
           <div className="grid gap-8 overflow-hidden rounded-3xl bg-[#193b2b] p-4 md:grid-cols-[1.5fr_1fr] md:p-6">

@@ -17,10 +17,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://rajanganaya-tourism-psi.vercel.app"),
 
-  title: "RAJANGANAYA TOURISM | Discover Nature & Village Life",
-
+  title: "Rajanganaya Tourism, Sri Lanka | Agro & Village Experiences",
   description:
-    "Discover authentic agro-tourism experiences in Rajanganaya, Sri Lanka. Explore farming, village culture, nature, adventure and peaceful stays.",
+  "Discover Rajanganaya, Sri Lanka — a destination for future agro-tourism, authentic village culture, traditional farming, nature and rural experiences.",
 
   verification: {
     google: "pl5mza5Cc9rLjnYkCq4zRw9scs3t6CAbd0Hyhv13mi8",
