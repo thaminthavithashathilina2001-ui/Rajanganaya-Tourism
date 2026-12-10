@@ -12,7 +12,7 @@ const experiences = {
       "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=2000&q=90",
     highlights: ["Traditional farming", "Paddy field experience", "Nature connection", "Local farmer interaction"],
   },
-  "food-culture": {
+  "food-and-culture": {
     title: "Food & Culture",
     subtitle: "Taste the Authentic Flavours of Sri Lanka",
     description:
@@ -21,7 +21,7 @@ const experiences = {
       "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=2000&q=90",
     highlights: ["Traditional village meals", "Sri Lankan cooking", "Local food experiences", "Cultural discovery"],
   },
-  "stays-trails": {
+  "stays-and-trails": {
     title: "Stays & Trails",
     subtitle: "Stay Close to Nature",
     description:
@@ -57,7 +57,7 @@ const experiences = {
       "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=2000&q=90",
     highlights: ["Traditional atmosphere", "Heritage-inspired design", "Relaxation", "Cultural charm"],
   },
-  "yoga-ayurveda": {
+  "yoga-and-ayurveda": {
     title: "Yoga & Ayurveda",
     subtitle: "Find Your Balance in Nature",
     description:
@@ -84,7 +84,7 @@ const experiences = {
       "https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=2000&q=90",
     highlights: ["Outdoor camping", "Starry night atmosphere", "Campfire moments", "Nature experience"],
   },
-  "yaga-festivals": {
+  "yaga-and-festivals": {
     title: "Yaga & Festivals",
     subtitle: "Celebrate the Spirit of Village Traditions",
     description:
