@@ -1,7 +1,7 @@
 
 import Link from "next/link";
 import { notFound } from "next/navigation";
-
+export const instant = false;
 const experiences = {
   "hands-on-farming": {
     title: "Hands-on Farming",
