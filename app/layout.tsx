@@ -13,6 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://rajanganaya-tourism-psi.vercel.app"),
 
@@ -20,6 +21,10 @@ export const metadata: Metadata = {
 
   description:
     "Discover authentic agro-tourism experiences in Rajanganaya, Sri Lanka. Explore farming, village culture, nature, adventure and peaceful stays.",
+
+  verification: {
+    google: "pl5mza5Cc9rLjnYkCq4zRw9scs3t6CAbd0Hyhv13mi8",
+  },
 
   openGraph: {
     title: "RAJANGANAYA TOURISM",
@@ -38,6 +43,7 @@ export const metadata: Metadata = {
     type: "website",
   },
 };
+
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
